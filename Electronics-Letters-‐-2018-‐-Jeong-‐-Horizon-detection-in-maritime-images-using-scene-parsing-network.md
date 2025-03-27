@@ -86,3 +86,22 @@ strides = 보폭, 필터가 얼마나 움직이는지. conv이후 몇칸 움직�
 다양한 카테고리를 구별할 수 있게 도와주는 sub-region context를 포함한다.
 hierarchical global prior을 통해 각 다른 scale과 sub-region에 따른 정보를 포함할 수 있다.
 
+[PSPNet의 전체적 구조]
+![image](https://github.com/user-attachments/assets/9f5e9251-3620-4cae-a32e-788a063e5f45)
+
+Pre-trained ResNet
+Dilated convolution 사용
+input image > feature map 생성 > pyramid pooling module로 전달
+feature map의 output size는 input image의 1/8이 됨
+
+![image](https://github.com/user-attachments/assets/468adc56-b20a-4f84-a528-3139165a5d64)
+
+Pyramid pooling module
+Global scene prior로서 여러 level에서의 context 정보 추출
+![image](https://github.com/user-attachments/assets/30f5c22d-a8fb-496c-bd9c-8c1661726b14)
+
+
+----
+
+논문 본문
+
