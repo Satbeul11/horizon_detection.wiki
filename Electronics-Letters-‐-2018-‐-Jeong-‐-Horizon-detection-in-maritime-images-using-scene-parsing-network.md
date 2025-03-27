@@ -43,3 +43,8 @@ original 논문명 "Deep Residual Learning for Image Recognition"
 ResNet의 핵심은 Residual Block을 제안.
 ![image](https://github.com/user-attachments/assets/8884e259-8055-4d05-a999-e56782d6037e)
 
+기존 망과의 차이는 입력값을 출력값에 더해줄 수 있도록 지름길(shortcut)을 하나 추가.
+
+
+
+
